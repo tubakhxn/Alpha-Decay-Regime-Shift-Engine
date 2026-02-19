@@ -1,5 +1,8 @@
 
 # 3D Alpha Decay & Regime Shift Engine
+## Creator / Dev
+## tubakhxn
+<img width="2989" height="1420" alt="image" src="https://github.com/user-attachments/assets/35a5fabf-2b2b-4552-988c-dbccfcb9acbe" />
 
 ## What is this project?
 This is a full-featured, interactive quant research dashboard for:
@@ -47,5 +50,5 @@ Built with Python, NumPy, Pandas, Plotly, Streamlit, and scikit-learn.
 - All core logic implemented, no placeholders
 - Single-command runnable via Streamlit
 
-## Creator / Dev
-## tubakhxn
+
+
